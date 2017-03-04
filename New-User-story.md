@@ -1,5 +1,7 @@
-(1) As a user, I want to scan functionality so that I can scan enemy ships.
+(1) As a user, I want to see more variety of games so that I can have more fun.
 
-(2) As a user, I want ships have different functionality so that I can have more fun.
+(2) As a user, I want to see more variety of ships, like civilian ships (Clipper (size: 3) and Dinghy (size: 1) ship instead of Cruiser and Destroyer ship types from the military ships).
 
-(2) As a user, I want civilian ships so that I can have more challenges.
+(3) As a user, I want to make civilian ships sink after taking only 1 hit regardless of their size.
+
+(4) As a user, I want to give the Battleship and Submarine ship types a stealth capability that allows them to evade scans.
