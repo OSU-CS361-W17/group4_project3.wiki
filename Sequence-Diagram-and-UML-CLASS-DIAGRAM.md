@@ -11,4 +11,5 @@
 ![](https://cdn.discordapp.com/attachments/280771721693364225/287383164626927616/ED_Danny.jpg)
 
  George Mistkawi
-![](https://images.discordapp.net/.eJwNybENwyAQAMBdGADMC_HgAVwlZerohRFGwoDgXUXZ3W7vfuIaRaziYO5zVWrPM7Sxy8ltUIoytZZKpJ6nDO1UxEzhOGPlqcAtiNovBkCDtmjdQ2icQw_grTfPgtpypfL9vF-y1yT-N0oGIxo.5OSGHDDXsEKG-CMudvq2fhfznfs?width=239&height=301)
+
+![](https://images.discordapp.net/.eJwNyNEKhSAMANB_8QNcjnDa3wwTCyplW_Rwuf9eTwfOz91yuMVtZkMXgHXX0mX1al24Vd96b0flsasv_QQ247Kd9TIFTBNRyNOMGDBEiukrmlPOgSjGj0QIwo_4cTX3fwGgRCGn._H7UWJ1lok7RUKyNrZhzHC9PNPA?width=400&height=236)
