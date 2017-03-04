@@ -1,5 +1,7 @@
 
-(1) # Card: As a user, I want to add more variety of ships, like civilian ships (Clipper whose size is 3 and Dinghy whose size is 1 ship instead of Cruiser and Destroyer ship types from the military ships).
+(1) Card: As a user, I want to add more variety of ships so that it makes game more variety. 
+    Conversation： Adding some civilian ships (Clipper whose size is 3 and Dinghy whose size is 1 ship instead of Cruiser and Destroyer ship types from the military ships) can make the game funnier. 
+    Confirmation: There are no ships called Cruiser and Destroyer and have ships called Clipper whose size is 3 and Dinghy whose size is 1 ship
 
 (2) As a user, I want to make civilian ships sink after taking only 1 hit regardless of their size so that the game would not be unattractive.
 
