@@ -1,6 +1,6 @@
 (1) As a user, I want to see more variety of games so that I can have more fun.
 
-(2) As a user, I want to see more variety of ships, like civilian ships (Clipper (size: 3) and Dinghy (size: 1) ship instead of Cruiser and Destroyer ship types from the military ships).
+(2) As a user, I want to see more variety of ships, like civilian ships (Clipper whose size is 3 and Dinghy whose size is 1 ship instead of Cruiser and Destroyer ship types from the military ships).
 
 (3) As a user, I want to make civilian ships sink after taking only 1 hit regardless of their size.
 
